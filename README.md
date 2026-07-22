@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou [Seu Nome]
+# 👋 Olá, eu sou Gabriel
 
 🎓 Graduando em **Ciência da Computação** pela **Universidade Federal do Maranhão (UFMA)**.
 
