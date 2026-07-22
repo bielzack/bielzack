@@ -2,7 +2,7 @@
 
 🎓 Graduando em **Ciência da Computação** pela **Universidade Federal do Maranhão (UFMA)**.
 
-💻 Apaixonado por tecnologia e desenvolvimento de software, sempre buscando criar soluções eficientes, escaláveis e seguras. Estou constantemente aprendendo novas tecnologias e aprimorando minhas habilidades em programação e engenharia de software.
+💻 Apaixonado por tecnologia e sempre buscando criar soluções eficientes, escaláveis e seguras. Estou constantemente aprendendo novas tecnologias e aprimorando minhas habilidades em programação e nas demais áreas da tecnologia.
 
 ---
 
